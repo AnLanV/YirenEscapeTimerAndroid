@@ -2,7 +2,17 @@
 
 纯原创 **Kotlin 多模块工程（`:core` 纯 JVM + `:app` Android 10+ 原生界面）**，无任何输入注入、无无障碍服务、无需 Shizuku 或 Root，仅在外部只读识别并显示对方脱身 **12.0s** 倒计时小悬浮窗。
 
-- PC（Windows）版本仓库：https://github.com/AnLanV/YirenEscapeTimer
+## 立即下载
+
+<p>
+  <a href="https://github.com/AnLanV/YirenEscapeTimerAndroid/releases/download/v1.0.0/YirenEscapeTimer-android-v1.0.0.apk">
+    <img src="https://img.shields.io/badge/%E7%82%B9%E5%87%BB%E4%B8%8B%E8%BD%BD-%E5%AE%89%E5%8D%93%E7%89%88%20(Android%2010%2B)-3ddc84?style=for-the-badge&logo=android&logoColor=white" alt="点击下载安卓版" />
+  </a>
+</p>
+
+| 平台 | 一键直链下载 | 版本与说明 | 全部版本 |
+| :--- | :--- | :--- | :--- |
+| **安卓版（Android 10+）** | [**点击下载安卓版（APK 安装包，约 9.6 MB）**](https://github.com/AnLanV/YirenEscapeTimerAndroid/releases/download/v1.0.0/YirenEscapeTimer-android-v1.0.0.apk) | `v1.0.0`，默认游戏内录 + 视觉融合 | [Releases 页面](https://github.com/AnLanV/YirenEscapeTimerAndroid/releases) |
 
 ## 核心特性
 
@@ -10,7 +20,7 @@
   - **游戏内录**：Android 10+ `AudioPlaybackCapture`（16kHz 单声道），两级门控（RMS 静音跳过 + Log-Mel 模板匹配，`< 0.1ms`）。若设备或应用禁止内录或未授权录音，会自动降级为纯视觉双模态（体力 `-3` + 人物光效），依然可正常工作。
   - **列投影数格（右上角 5 格体力）**：自动适应不同屏幕纵横比与菱形间距，检测 `-3` 格骤降（过滤 `-1` 垫步、`-2` 强制取消）。
   - **脱身金光/白金残影检测**：非对称滑动基线差分爆发检测。
-- **极简小悬浮窗**：复刻 PC 版圆角暗色胶囊——红橙色 **12.0s** 倒计时 + 进度条 → 归零变绿色 **「脱身好了」**。
+- **极简小悬浮窗**：圆角暗色胶囊——红橙色 **12.0s** 倒计时 + 进度条 → 归零变绿色 **「脱身好了」**。
   - 默认可自由拖动（带右上角「可拖动」提示），横/竖屏坐标分别记忆；
   - 双击悬浮窗、取消勾选「允许自由移动悬浮窗」或在通知栏点「锁定穿透」即可一键开启触控穿透；
   - 内置全屏半透明 **5 格体力校准框**，适配各类全面屏/挖孔屏。
@@ -18,7 +28,7 @@
 
 ## 安装与使用
 
-1. 前往本仓库 **Releases** 页面下载 `YirenEscapeTimer-android-v1.0.0.apk` 并传到 Android 10+ 手机安装（或通过 `adb install -r YirenEscapeTimer-android-v1.0.0.apk`）。
+1. 点击上方 [**点击下载安卓版**](https://github.com/AnLanV/YirenEscapeTimerAndroid/releases/download/v1.0.0/YirenEscapeTimer-android-v1.0.0.apk)（或前往 [Releases 页面](https://github.com/AnLanV/YirenEscapeTimerAndroid/releases)）下载 `YirenEscapeTimer-android-v1.0.0.apk` 并安装到 Android 10+ 手机（或通过 `adb install -r YirenEscapeTimer-android-v1.0.0.apk`）。
 2. 打开 **异人之下计时助手**，点击 **启动监测悬浮窗**：
    - 按引导允许 **「显示在其他应用上层」**（悬浮窗权限）；
    - 按引导允许 **录音权限**（用于 `AudioPlaybackCapture` 游戏内录）与 **通知权限**；
