@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.YirenEscapeTimer" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">#4ADE80</item>
+        <item name="colorOnPrimary">#0F141A</item>
+        <item name="colorSecondary">#38BDF8</item>
+        <item name="android:windowBackground">#11161D</item>
+        <item name="android:statusBarColor">#11161D</item>
+        <item name="android:navigationBarColor">#11161D</item>
+    </style>
+</resources>

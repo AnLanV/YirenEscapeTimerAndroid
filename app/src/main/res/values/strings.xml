@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">异人之下计时助手</string>
+    <string name="notif_channel_name">脱身计时监测服务</string>
+</resources>

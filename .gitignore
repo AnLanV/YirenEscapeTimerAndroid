@@ -1,0 +1,16 @@
+# Gradle & build artifacts
+.gradle/
+build/
+**/build/
+local.properties
+*.iml
+.idea/
+.kotlin/
+
+# Local test fixtures & release outputs
+test_fixtures/
+release/
+*.apk
+*.aab
+*.mp4
+*.log
